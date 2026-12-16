@@ -21,7 +21,7 @@ local type reaper_array = record
 	metamethod __len: function(self): integer
 end
 
--- `HWND`, `identifier` and the eleven ReaImGui handles are raw C pointers.
+-- `HWND`, `identifier` and the twelve ReaImGui handles are raw C pointers.
 -- They share one opaque record for interchangeability.
 -- e.g. ImGui_Resource can be an image or font for ImGui_Attach/ImGui_Detach.
 local type cpointer = record userdata end
