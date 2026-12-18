@@ -1,1 +1,1 @@
-./rockspecs/luasocket-tl-type-0.0.3-1.rockspec
+./rockspecs/reaper-tl-type-0.0.2-1.rockspec
